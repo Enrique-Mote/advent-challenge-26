@@ -1,0 +1,38 @@
+# Leiningen build artifacts & dependencies
+/target/
+/lib/
+/classes/
+/checkouts/
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+/.lein-deps-sum
+/.lein-repl-history
+/.lein-plugins/
+/.lein-failures
+
+# nREPL & ClojureScript
+/.nrepl-port
+/.cljs_nashorn_repl/
+
+# CIDER / Emacs
+.dir-locals.el
+
+# Cursive / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Calva / VS Code
+.vscode/
+.calva/
+
+# Local environment & OS files
+profiles.clj
+.DS_Store
+Thumbs.db
+
+.clj-kondo/
+.lsp/
