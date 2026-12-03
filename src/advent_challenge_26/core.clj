@@ -59,13 +59,14 @@
           [result-pattern steps] (steps-to-command next-command waypoints-pattern)]
       (recur (rest program) (nthrest result-pattern steps) (+ path-sum steps)))))
 
+;; Second Advent Challenge - Dic 2nd
+
 (defn second-advent-challenge
   []
   (let [content (get-file-input "advent-challenge-input-day2.txt")
         program (str/split content #"")]
     (calculate-waypoint-path program fixed-traypoints-pattern 0)))
 
-;; "roygbv"
 (defn arrange-program
   [program]
   (let [occurrences (reduce accumulate-item-id {} program)]
