@@ -39,7 +39,7 @@
         least-common-ids (map key (take 3 sorted-counters))]
     (reduce * least-common-ids)))
 
-;; First Advent Challenge - Dic 1st
+;; Second Advent Challenge - Dic 2nd
 
 (def fixed-traypoints-pattern
   (str/split "roygbv" #""))
@@ -58,8 +58,6 @@
     (let [next-command (first program)
           [result-pattern steps] (steps-to-command next-command waypoints-pattern)]
       (recur (rest program) (nthrest result-pattern steps) (+ path-sum steps)))))
-
-;; Second Advent Challenge - Dic 2nd
 
 (defn second-advent-challenge
   []
