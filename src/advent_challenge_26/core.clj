@@ -71,12 +71,8 @@
   [program]
   (let [occurrences (reduce accumulate-item-id {} program)]
     (vec (concat
-               (repeat (get occurrences "r" 0) "r")
-               (repeat (get occurrences "v" 0) "v")
-               (repeat (get occurrences "b" 0) "b")
-               (repeat (get occurrences "g" 0) "g")
-               (repeat (get occurrences "y" 0) "y")
-               (repeat (get occurrences "o" 0) "o")))))
+           (repeat (get occurrences "r" 0) "r")
+           (mapcat #(repeat (get occurrences % 0) %) (reverse (rest fixed-traypoints-pattern)))))))
 
 (defn second-advent-challenge-part-2
   []
